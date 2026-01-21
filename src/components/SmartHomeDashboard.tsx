@@ -155,7 +155,7 @@ const SmartHomeDashboard = () => {
                         tickLine={false}
                         axisLine={false}
                         unit="°C"
-                        domain={[0, 70]} 
+                        domain={[0, 40]} 
                     />
                     
                     <Tooltip contentStyle={{ backgroundColor: '#1e293b', border: 'none', borderRadius: '8px', color: '#f1f5f9' }} />
